@@ -1,0 +1,101 @@
+﻿text,intent
+hi,greeting
+hello,greeting
+hey,greeting
+hi there,greeting
+hello there,greeting
+hey bot,greeting
+hello bot,greeting
+good morning,greeting
+good afternoon,greeting
+good evening,greeting
+how are you,greeting
+how are you today,greeting
+hey how are you,greeting
+what's up,greeting
+nice to meet you,greeting
+hi my friend,greeting
+hello my friend,greeting
+hey there bot,greeting
+how is it going,greeting
+good morning bot,greeting
+bye,goodbye
+bye bye,goodbye
+goodbye,goodbye
+see you,goodbye
+see you later,goodbye
+see you tomorrow,goodbye
+good night,goodbye
+i have to go,goodbye
+i have to go now,goodbye
+i am leaving,goodbye
+talk to you later,goodbye
+talk to you tomorrow,goodbye
+bye bot,goodbye
+goodbye my friend,goodbye
+ok bye,goodbye
+i need to sleep good night,goodbye
+time to go,goodbye
+have a nice day bye,goodbye
+see you soon,goodbye
+catch you later,goodbye
+tell me a joke,joke
+say a joke,joke
+i want a joke,joke
+make me laugh,joke
+do you know a joke,joke
+do you know any jokes,joke
+tell me something funny,joke
+say something funny,joke
+another joke please,joke
+one more joke,joke
+can you tell me a joke,joke
+give me a funny joke,joke
+i want to laugh,joke
+tell me a funny story,joke
+got any jokes,joke
+i am bored make me laugh,joke
+joke please,joke
+a new joke please,joke
+can you be funny,joke
+tell me the best joke,joke
+help me with my homework,homework
+i have homework,homework
+i have math homework,homework
+i don't understand the lesson,homework
+explain the lesson,homework
+explain this problem,homework
+i need to study,homework
+help me study,homework
+i have an exam tomorrow,homework
+i have a science test,homework
+can you explain the lesson,homework
+i can't solve this problem,homework
+solve this math problem with me,homework
+my homework is hard,homework
+this question is difficult,homework
+how do i study for the exam,homework
+i need help with math,homework
+can you help me with science,homework
+help me solve the question,homework
+i don't understand my homework,homework
+i want to play,games
+i want to play a game,games
+let's play,games
+let's play a game,games
+can we play,games
+can we play a game,games
+play with me,games
+suggest a game,games
+do you have games,games
+what is the best game,games
+what game do you like,games
+what should i play,games
+what can we play today,games
+i want a new game,games
+tell me a good game,games
+i love video games,games
+i like playing football,games
+let's play together,games
+do you know a fun game,games
+recommend a game please,games
